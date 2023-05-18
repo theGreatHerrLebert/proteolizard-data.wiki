@@ -1,1 +1,1 @@
-# The data representations provided by proteolizard-data
+# Data representations provided by proteolizard-data
