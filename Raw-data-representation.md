@@ -5,5 +5,5 @@ LC-IMS-MS/MS datasets consist of 4D datapoints, timsTOF data being no exception.
 * scanId -> [inverse ion-mobility](https://en.wikipedia.org/wiki/Ion_mobility_spectrometry) 1/K0
 * tofId -> [mass-to-charge ratio](https://en.wikipedia.org/wiki/Mass-to-charge_ratio) of the ion
 
-Depending on the aquisition scheme used, e.g. [DDA-PASEF](https://www.mcponline.org/article/S1535-9476(20)32012-0/fulltext), [DIA-PASEF](https://www.nature.com/articles/s41592-020-00998-0), [MIDIA](https://www.biorxiv.org/content/10.1101/2023.01.30.526204v1), datapoints will also be linked to additional information like fragmentation being applied or quadrupole m/z filter settings.
+Depending on the aquisition scheme used, e.g. [ddaPASEF](https://www.mcponline.org/article/S1535-9476(20)32012-0/fulltext), [diaPASEF](https://www.nature.com/articles/s41592-020-00998-0), [midiaPASEF](https://www.biorxiv.org/content/10.1101/2023.01.30.526204v1), datapoints will also be linked to additional information like fragmentation being applied or quadrupole m/z filter settings.
 # Basic usage
