@@ -23,4 +23,6 @@ frame = handle.get_frame(1)
 print(frame)
 ```
 
+Giving you:
+
 `TimsFrame(id: 1, num data-points: 211960, sum intensity: 12270522)`
