@@ -1,4 +1,4 @@
-# Connect to a timsTOF dataset
+# Basic usage
 
 After you successfully build the proteolizard binary, you are ready to connect to a timsTOF TDF-file. This is done by creating a handle to the raw-datset which we can use to fetch parts of the raw-data required. We can also have a look at metadata such as frame types (MS-I vs MS-II), quadrupole settings during PASEF etc.
 
@@ -23,6 +23,34 @@ frame = handle.get_frame(1)
 print(frame)
 ```
 
-Giving you:
+Wich will return a TimsFrame:
 
 `TimsFrame(id: 1, num data-points: 211960, sum intensity: 12270522)`
+
+You can also query all frames in a given retention time range (caution, rt-start/rt-end values should be given in seconds):
+
+```python
+slice = slic = handle.get_slice_rt_range(120, 180)
+```
+
+Wich will return a TimsSlice:
+`TimsSlice(frame start: 1130, frame end: 1691)`
+
+# Classes
+
+## PyTimsDataHandleDDA
+
+### Constructor
+
+### Properties
+
+### Methods
+
+## PyTimsDataHandleDIA
+
+### Constructor
+
+### Properties
+
+### Methods
+
