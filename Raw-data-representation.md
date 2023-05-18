@@ -1,9 +1,20 @@
 # General
-LC-IMS-MS/MS datasets consist of 4D datapoints, timsTOF data being no exception. Here, every raw-datapoint can be expressed as quadruple of the form `<rt, im, mz, i>`, holding **retention-time** from the LC separation, **ion-mobility** from the drift gas separation, e.g. trapped-ion-mobility-separation (TIMS), **mass-to-charge (m/z) ratio** and **intensity** from the mass spectrometer, e.g. time-of-flight (TOF). One could also say that an intensity value is measured for analytes along three different axes of separation. Since the resolution of a given experiment is finite and depending on the type of device used and the hardware parameter settings, it is also possible to index intensities which can be beneficial for both storage and in-memory representation. In fact, the intensity values are stored in the TDF file that way, and functions are used on data-load to translate them back to values with physical meaning. The mappings look as follows, where all indices are `integers` representing a value that is given as `float`:
 
-* frameId -> [retention time](https://www.sciencedirect.com/topics/chemistry/retention-time) in seconds
-* scanId -> [inverse ion-mobility](https://en.wikipedia.org/wiki/Ion_mobility_spectrometry) 1/K0
-* tofId -> [mass-to-charge ratio](https://en.wikipedia.org/wiki/Mass-to-charge_ratio) of the ion
+Liquid Chromatography - Ion Mobility Spectrometry - Tandem Mass Spectrometry (LC-IMS-MS/MS) datasets, including those produced from timsTOF instruments, comprise four-dimensional (4D) data points. Each raw data point is represented as a quadruple, <rt, im, mz, i>, where:
 
-Depending on the aquisition scheme used, e.g. [ddaPASEF](https://www.mcponline.org/article/S1535-9476(20)32012-0/fulltext), [diaPASEF](https://www.nature.com/articles/s41592-020-00998-0), [midiaPASEF](https://www.biorxiv.org/content/10.1101/2023.01.30.526204v1), datapoints will also be linked to additional information like fragmentation being applied or quadrupole m/z filter settings.
+* rt refers to the Retention Time, derived from the Liquid Chromatography (LC) separation phase.
+* im signifies the Ion Mobility, captured from the drift gas separation phase, often using a method such as Trapped-Ion-Mobility-Separation (TIMS).
+* mz represents the Mass-to-Charge ratio, provided by the Mass Spectrometer (for instance, a Time-of-Flight or TOF instrument).
+* i stands for the Intensity of the signal captured by the mass spectrometer.
+
+Each of these values characterizes the analytes along three different separation axes, with an intensity measurement at each point. The resolution of a given experiment is finite, contingent on the type of device used and its hardware parameter settings.
+
+It is also worthwhile to note that it can be beneficial to index these intensity values for more efficient storage and in-memory representation. This technique is employed in the handling of data stored in TDF files, where intensity values are indexed and then translated back to physically meaningful values upon data load. The mappings for the indices and their corresponding floating-point values are as follows:
+
+* frameId corresponds to [retention time](https://www.sciencedirect.com/topics/chemistry/retention-time) in seconds
+* scanId corresponds to [inverse ion-mobility](https://en.wikipedia.org/wiki/Ion_mobility_spectrometry) 1/K0
+* tofId corresponds to [mass-to-charge ratio](https://en.wikipedia.org/wiki/Mass-to-charge_ratio) of the ion
+
+Please note that the precise information linked to datapoints can vary depending on the acquisition scheme used, such as [ddaPASEF](https://www.mcponline.org/article/S1535-9476(20)32012-0/fulltext), [diaPASEF](https://www.nature.com/articles/s41592-020-00998-0), or [midiaPASEF](https://www.biorxiv.org/content/10.1101/2023.01.30.526204v1). Some of this additional information may pertain to whether fragmentation was applied or specific quadrupole m/z filter settings.
+
 # Basic usage
