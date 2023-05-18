@@ -18,3 +18,10 @@ It is also worthwhile to note that it can be beneficial to index these intensity
 Please note that the precise information linked to datapoints can vary depending on the acquisition scheme used, such as [ddaPASEF](https://www.mcponline.org/article/S1535-9476(20)32012-0/fulltext), [diaPASEF](https://www.nature.com/articles/s41592-020-00998-0), or [midiaPASEF](https://www.biorxiv.org/content/10.1101/2023.01.30.526204v1). Some of this additional information may pertain to whether fragmentation was applied or specific quadrupole m/z filter settings.
 
 # Basic usage
+The proteolizard-data library offers Python classes that efficiently encapsulate and provide access to the four-dimensional (4D) data generated from the timsTOF experiments. These classes also incorporate built-in functionalities for frequently needed tasks, such as filtering and vectorization.
+
+The foundational class for working with timsTOF raw data is TimsFrame. This class represents a single retention time, which can be associated with either a precursor or fragment spectrum. Each TimsFrame instance contains several scans separated by ion mobility.
+
+A TimsFrame can be deconstructed into a collection of MzSpectra objects. Each MzSpectra object contains a single scan (or m/z-spectrum), which is generated for a particular ion mobility.
+
+Conversely, multiple TimsFrame instances can be aggregated into a TimsSlice object. TimsSlice is a more complex structure that holds collections of both precursor and fragment TimsFrame instances, allowing for a more complete representation of the experimental data.
