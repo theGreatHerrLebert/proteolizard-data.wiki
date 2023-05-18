@@ -15,3 +15,12 @@ print(handle.meta_data)
 |  0 |    1 | 0.554466 | +          |          8 |          0 |        0 |           2312 |            12276207 |        918 |     211960 |               1 | 25.6798 | 25.3503 |                 1 |               1 |             99.953 |     99.953 |
 |  1 |    2 | 0.807918 | +          |          8 |          8 |   520192 |            646 |               51427 |        918 |        715 |               1 | 25.6798 | 25.3501 |                 1 |               1 |             99.953 |     99.953 |
 |  2 |    3 | 0.912566 | +          |          8 |          8 |   524288 |            574 |               61312 |        918 |        830 |               1 | 25.6798 | 25.3501 |                 1 |               1 |             99.953 |     99.953 |
+
+The simplest form of raw-data fetching is to get a single TimsFrame by its Id, which represents a collection of ion-mobility separated mass spectra at a single retention time:
+
+```python
+frame = handle.get_frame(1)
+print(frame)
+```
+
+`TimsFrame(id: 1, num data-points: 211960, sum intensity: 12270522)`
