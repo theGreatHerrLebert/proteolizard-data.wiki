@@ -1,6 +1,6 @@
-# Connect to a bruker TimsTOF dataset
+# Connect to a timsTOF dataset
 
-After you successfully build the proteolizard binary, you are ready to connect to a TDF-file. This is done by creating a handle to the raw-datset which we can use to fetch parts of the raw-data required. We can also have a look at metadata such as frame types (MS-I vs MS-II), quadrupole settings during PASEF etc.
+After you successfully build the proteolizard binary, you are ready to connect to a timsTOF TDF-file. This is done by creating a handle to the raw-datset which we can use to fetch parts of the raw-data required. We can also have a look at metadata such as frame types (MS-I vs MS-II), quadrupole settings during PASEF etc.
 
 ```python
 import pandas as pd
