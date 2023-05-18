@@ -25,3 +25,56 @@ The foundational class for working with timsTOF raw data is `TimsFrame`. This cl
 A `TimsFrame` can be deconstructed into a collection of `MzSpectrum` objects. Each `MzSpectrum` object contains a single scan (or m/z-spectrum), which is generated for a particular ion mobility.
 
 Conversely, multiple `TimsFrame` instances can be aggregated into a `TimsSlice` object. `TimsSlice` is a more complex structure that holds collections of both precursor and fragment `TimsFrame` instances, allowing for a more complete representation of the experimental data.
+
+## TimsFrame
+
+### Constructor
+
+### Properties
+
+### Methods
+
+
+## MzSpectrum
+
+### Constructor
+
+### Properties
+
+### Methods
+
+
+## TimsSlice
+
+### Constructor
+
+### Properties
+
+### Methods
+
+
+## TimsFrameVectorized
+
+### Constructor
+
+### Properties
+
+### Methods
+
+
+## MzVector
+
+### Constructor
+
+### Properties
+
+### Methods
+
+
+## TimsSliceVectorized
+
+### Constructor
+
+### Properties
+
+### Methods
