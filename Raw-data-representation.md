@@ -34,6 +34,8 @@ Conversely, multiple `TimsFrame` instances can be aggregated into a `TimsSlice` 
 
 ### Methods
 
+### Usage example
+
 
 ## MzSpectrum
 
@@ -42,6 +44,8 @@ Conversely, multiple `TimsFrame` instances can be aggregated into a `TimsSlice` 
 ### Properties
 
 ### Methods
+
+### Usage example
 
 
 ## TimsSlice
@@ -52,6 +56,8 @@ Conversely, multiple `TimsFrame` instances can be aggregated into a `TimsSlice` 
 
 ### Methods
 
+### Usage example
+
 
 ## TimsFrameVectorized
 
@@ -60,6 +66,8 @@ Conversely, multiple `TimsFrame` instances can be aggregated into a `TimsSlice` 
 ### Properties
 
 ### Methods
+
+### Usage example
 
 
 ## MzVector
@@ -70,6 +78,8 @@ Conversely, multiple `TimsFrame` instances can be aggregated into a `TimsSlice` 
 
 ### Methods
 
+### Usage example
+
 
 ## TimsSliceVectorized
 
@@ -78,3 +88,5 @@ Conversely, multiple `TimsFrame` instances can be aggregated into a `TimsSlice` 
 ### Properties
 
 ### Methods
+
+### Usage example
